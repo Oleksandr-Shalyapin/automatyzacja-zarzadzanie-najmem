@@ -1,0 +1,9 @@
+id,typ,mieszkanie,wiadomosc,termin_wprowadzenia,budzet_zl,czynsz_zl
+1,zapytanie,Kawalerka Centrum,"Dzień dobry, czy mieszkanie jest wolne? Mogę wprowadzić się od 1 stycznia, pracuję zdalnie, bez zwierząt. Czy mogę obejrzeć w tym tygodniu?",2027-01-01,2200,2100
+2,zapytanie,2-pok. Praga,"Czy można z małym psem? Szukamy od lutego, dwie osoby.",2027-02-01,3000,3200
+3,usterka,3-pok. Mokotów,"Zalewa łazienkę z góry, woda kapie na sufit, proszę o pilny kontakt!",,,
+4,zapytanie,2-pok. Wola,"Interesuje mnie mieszkanie, kiedy mogę je zobaczyć? Budżet do 3500 zł, wprowadzenie od zaraz.",2026-12-22,3500,3400
+5,czynsz,1-pok. Ochota,"Czy mogę zapłacić czynsz w dwóch ratach w tym miesiącu?",,,
+6,zapytanie,Kawalerka Centrum,"Czy cena podlega negocjacji? Mogę zapłacić 1800 zł.",2027-01-15,1800,2100
+7,usterka,2-pok. Praga,"Nie działa ogrzewanie, w mieszkaniu jest 14 stopni.",,,
+8,zapytanie,3-pok. Mokotów,"Szukamy mieszkania dla rodziny od marca, budżet 4500 zł. Czy jest miejsce parkingowe?",2027-03-01,4500,4300
