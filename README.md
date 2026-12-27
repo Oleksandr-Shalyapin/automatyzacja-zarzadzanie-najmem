@@ -23,24 +23,8 @@ konkrecie, a nie na opisie.
 Dane kandydatów: minimalizacja, bez kopii dokumentów tożsamości
 w systemie automatyzacji (RODO).
 
-## Ekonomia celu
-
-5 firm zarządzania najmem × 2 000 zł/mies. = 10 000 zł/mies.
-Klient docelowy: firma z portfelem 80+ mieszkań, dla której abonament
-jest tańszy niż kolejna osoba do obsługi wiadomości.
-
 ## Pliki
 
 - `zapytania_przykladowe.csv` — 8 przykładowych zapytań i zgłoszeń
 - `automatyzacja_wynajem.py` — prototyp klasyfikacji i priorytetów
 - `raport.md` — raport wygenerowany przez prototyp
-
-## Timing startu (grudzień 2026)
-
-Okres 21 grudnia – 6 stycznia to martwy sezon na zimne kontakty
-z właścicielami firm (święta, Nowy Rok, Trzech Króli). Rozsądny układ:
-
-- **Do 6 stycznia:** wybór branży, lista 20 firm, dopracowanie demo.
-- **Od 7 stycznia (czwartek):** pierwsze rozmowy problemowe.
-- Kryterium walidacji bez zmian: min. 1 płatny pilot w 14 dni
-  od startu rozmów, zanim wydasz budżet startowy.
